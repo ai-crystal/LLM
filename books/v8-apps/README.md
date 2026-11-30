@@ -2,7 +2,7 @@
 
 > 大模型技术全景 · Dr. Dezeming · 2026
 
-共 10 章，[下载本册 PDF](../../output/v8-apps.pdf)。
+共 10 章，[下载本册 PDF](https://ai-crystal.github.io/LLM/output/v8-apps.pdf)。
 
 ## 目录
 

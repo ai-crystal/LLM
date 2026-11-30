@@ -2,7 +2,7 @@
 
 > 大模型技术全景 · Dr. Dezeming · 2026
 
-共 12 章，[下载本册 PDF](../../output/v3-pretrain.pdf)。
+共 12 章，[下载本册 PDF](https://ai-crystal.github.io/LLM/output/v3-pretrain.pdf)。
 
 ## 目录
 
