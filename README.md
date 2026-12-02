@@ -23,7 +23,7 @@
 | 07 | [推理与部署篇](books/v7-inference/README.md) | 引擎、压缩与投机解码 | 132 | [阅读](books/v7-inference/README.md) | <a href="https://ai-crystal.github.io/LLM/output/v7-inference.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
 | 08 | [应用与 Agent 系统篇](books/v8-apps/README.md) | 检索、工具与智能体 | 141 | [阅读](books/v8-apps/README.md) | <a href="https://ai-crystal.github.io/LLM/output/v8-apps.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
 | 09 | [多模态与生成篇](books/v9-multimodal/README.md) | 视觉、语音与扩散 | 121 | [阅读](books/v9-multimodal/README.md) | <a href="https://ai-crystal.github.io/LLM/output/v9-multimodal.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
-| 10 | [训练系统篇](books/v10-systems/README.md) | 并行、显存与通信 | 124 | [阅读](books/v10-systems/README.md) | <a href="https://ai-crystal.github.io/LLM/output/v10-systems.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
+| 10 | [训练系统篇](books/v10-systems/README.md) | 并行、显存与通信 | 125 | [阅读](books/v10-systems/README.md) | <a href="https://ai-crystal.github.io/LLM/output/v10-systems.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
 | 11 | [可解释性与评测篇](books/v11-interpret/README.md) | 看得懂与测得准 | 120 | [阅读](books/v11-interpret/README.md) | <a href="https://ai-crystal.github.io/LLM/output/v11-interpret.pdf" target="_blank" rel="noopener" data-router-ignore>下载</a> |
 
 ## 怎么读
